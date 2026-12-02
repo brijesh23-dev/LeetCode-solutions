@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0322-coin-change) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0268-missing-number) |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0268-missing-number) |
@@ -61,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0912-sort-an-array) |
 ## Dynamic Programming
 |  |
@@ -92,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0912-sort-an-array) |
 ## Breadth-First Search
 |  |
@@ -146,4 +151,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
