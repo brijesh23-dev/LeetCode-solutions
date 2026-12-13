@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0141-linked-list-cycle) |
 | [0344-reverse-string](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0344-reverse-string) |
+| [0680-valid-palindrome-ii](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0876-middle-of-the-linked-list) |
 ## String
 |  |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0412-fizz-buzz) |
+| [0680-valid-palindrome-ii](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Simulation
 |  |
@@ -166,4 +168,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0075-sort-colors) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/brijesh23-dev/LeetCode-solutions/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
